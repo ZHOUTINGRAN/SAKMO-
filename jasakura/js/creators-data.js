@@ -109,6 +109,16 @@ window.creators = {
       bio: '擅长公众号推文编排，文字功底扎实，拥有良好的摄影能力与审美，负责公众号内容与视觉统筹。',
       specs: '无',
       link: 'gallery.html'
+    },
+    {
+      name: '清心',
+      nameEn: 'Qing Xin',
+      role: '常驻 / 文字编辑',
+      portrait: 'images/creators/11.webp',
+      portraitAlt: '清心肖像',
+      bio: '喜读书，爱落笔。愿意捕捉画面里藏着的情绪，用温柔的文字，把一瞬的光影慢慢诉说。',
+      specs: '无',
+      link: 'gallery.html'
     }
    ],
 
