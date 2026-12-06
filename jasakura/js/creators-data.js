@@ -99,6 +99,16 @@ window.creators = {
       bio: '地球online一名喜欢摄影的NPC，摄影风格不限，热衷于捕捉生活中的小美好。来通过我的镜头，看我所看到的。',
       specs: '尼康 Z52',
       link: 'gallery.html'
+    },
+    {
+      name: '春寄星繁花',
+      nameEn: 'Chun Ji Xing',
+      role: '常驻 / 公众号主理人',
+      portrait: 'images/creators/10.webp',
+      portraitAlt: '春寄星繁花肖像',
+      bio: '擅长公众号推文编排，文字功底扎实，拥有良好的摄影能力与审美，负责公众号内容与视觉统筹。',
+      specs: '无',
+      link: 'gallery.html'
     }
    ],
 
